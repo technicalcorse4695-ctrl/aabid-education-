@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AABID EDUCATION</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f0fff4;
+            text-align: center;
+        }
+        header {
+            background: green;
+            color: white;
+            padding: 25px;
+        }
+        .box {
+            background: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        button {
+            background: green;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AABID EDUCATION</h1>
+    <p>आपकी शिक्षा, हमारा लक्ष्य</p>
+</header>
+
+<div class="box">
+    <h2>कक्षा 10वीं</h2>
+    <p>बोर्ड परीक्षा की तैयारी यहाँ करें।</p>
+</div>
+
+<div class="box">
+    <h3>📚 History</h3>
+    <button onclick="alert('History Notes जल्द आएँगे')">Open Notes</button>
+</div>
+
+<div class="box">
+    <h3>🔬 Science</h3>
+    <button onclick="alert('Science Notes जल्द आएँगे')">Open Notes</button>
+</div>
+
+<div class="box">
+    <h3>📐 Mathematics</h3>
+    <button onclick="alert('Math Notes जल्द आएँगे')">Open Notes</button>
+</div>
+
+</body>
+</html>
